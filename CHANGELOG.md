@@ -2,6 +2,13 @@
 
 Each section gives the tool count at the release it describes.
 
+## v0.7.1
+
+The final release of the Python edition. Development has ended, and a successor written in Rust is in progress. No behavior changes; the tool counts are unchanged from v0.7.0.
+
+- **Version label.** The server instructions sent to ChatGPT now say v0.7 instead of v0.6.
+- **Documentation.** The README shows v0.7 labels and links to the Japanese section at the top. The install guide no longer tells v0.4.0 and v0.5.0 users to wait for v0.6.0.
+
 ## v0.7.0
 
 Developer preview with optional Hyper-V VM screen control and file transfer. The bundled launchers register 49 tools, and the VM launchers register 58 with a valid VM configuration and the edit/create pilot on.

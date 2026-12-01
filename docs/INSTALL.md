@@ -53,7 +53,7 @@ Use the manual steps below as the reference.
 
 ## Updating
 
-**From v0.5.0 or v0.4.0.** Wait for the official v0.6.0 release.
+**From v0.5.0 or v0.4.0.** First move to the v0.6.0 tag by hand with the steps below. After that, update as described under "From v0.6.0 onward".
 The v0.5.0 helper advances to `origin/main`. The v0.4.0 release has no helper.
 For a tag-pinned update, stop the tunnel, Broker, Muse bridge and their active logon tasks.
 Use a clean `main` tracking the official HTTPS `origin/main`.

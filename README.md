@@ -1,5 +1,9 @@
 # Sora Commander
 
+**[日本語はこちら](#日本語)**
+
+> **v0.7.1 is the final release of this Python edition.** Development has ended, and a successor written in Rust is in progress. v0.7.1 changes no behavior; it only fixes version labels and documentation. No further updates are planned.
+
 **An open-source MCP server for Windows that lets ChatGPT read files and run approved commands on your PC, from an ordinary chat.** Reads inside folders you allow need no approval. Commands that are not plainly safe, and file edits, run only after you click **Approve** in a window on your PC.
 
 [![Sora Commander MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/kurojack-jp/SoraCommander/badges/card.svg)](https://glama.ai/mcp/servers/kurojack-jp/SoraCommander)
@@ -28,7 +32,7 @@ The demo uses `create_file`, which needs `dev-write-tools.txt` set to `on` from 
 
 *26 seconds, Japanese captions. On ChatGPT Plus with the Codex 5-hour limit at 0%, ChatGPT asks Sora Commander to create a file, you approve it in the window on your PC, and the file appears in Explorer. Recorded on the author's PC on 2026-11-21. It shows that this request still ran, not that tool calls never count toward any limit.*
 
-> **v0.6 developer preview. Not accepted for production use.**
+> **v0.7 developer preview. Not accepted for production use.**
 > In addition to the author's normal environment, a fresh Windows Sandbox trial on 2026-11-09 (administrator account) reached ChatGPT file reads and an Owner-approved command with exit code 0. Python and Git were borrowed read-only from the host. A second fresh Sandbox trial on 2026-11-21 installed Python 3.13 and Git from their official installers, without PowerShell 7, and `tools\setup.cmd` and the launch checks passed, also from a Japanese checkout path; it did not start a tunnel. These limited trials are not production acceptance. This software lets an AI operate your computer. Read each approval window before you click, and use it only if you can judge what a command does.
 
 > **Check your ChatGPT plan first**
@@ -91,11 +95,12 @@ unsupported for general use. Every command it receives still opens the approval 
 
 With one session approval, ChatGPT can view and use a Hyper-V VM you own and transfer files through two dedicated folders. Screens and files from the VM can reach ChatGPT. Use a dedicated offline guest with sample data. [VM screen control guide](docs/vm-control.md)
 
-## New in v0.7.0
+## New in v0.7.1
 
-Developer preview with optional Hyper-V VM screen control and file transfer. The bundled launchers register 49 tools, and the VM launchers register 58 with a valid VM configuration and the edit/create pilot on.
+The final release of the Python edition. No behavior changes, and the tool counts are unchanged from v0.7.0.
 
-- The Host and Muse bridge skip missing allowed folders with a warning. The setup check and Config Builder report them as well.
+- The server now reports itself to ChatGPT as v0.7 instead of v0.6.
+- Documentation fixes: version labels in this README, and the update steps in the install guide for v0.4.0 and v0.5.0.
 
 Earlier releases: see [CHANGELOG.md](CHANGELOG.md).
 
@@ -154,7 +159,7 @@ to recover from them — a paid companion guide is available:
 
 **Is it free?** Yes, under the AGPL v3.0. An optional paid walkthrough guide is listed above.
 
-**Can I use it in production?** No. v0.6 is a developer preview and reports `remote_ready=false`.
+**Can I use it in production?** No. v0.7 is a developer preview and reports `remote_ready=false`.
 
 **Can Muse operate my PC?** Not through the read-only bridge. It refuses commands.
 
@@ -183,6 +188,8 @@ Sora Commander is an independent project. It is not made, endorsed or supported 
 ---
 
 ## 日本語
+
+> **v0.7.1 は、この Python 版の最後のリリースです。** 開発はここで終了し、後継の Rust 版を開発中です。v0.7.1 は動作を変えず、版の表記と文書を直しただけです。今後の更新の予定はありません。
 
 > **まず ChatGPT のプランを確認**
 >
@@ -219,7 +226,7 @@ OpenAI の Secure MCP Tunnel で ChatGPT とつなぐ、Windows 用の MCP サ�
 
 許可フォルダの中の対応するテキストファイルを、承認窓で提案された内容を確認して承認した後に、ChatGPT が作成・編集できます。
 
-> **v0.6 開発者向けプレビューです。実用としての受入はしていません。**
+> **v0.7 開発者向けプレビューです。実用としての受入はしていません。**
 > 作者の通常環境に加え、2026-11-09に新しいWindowsサンドボックス（管理者権限のユーザー）で、ChatGPTからのファイル読取りとOwner承認付きコマンドの終了コード0まで試しました。PythonとGitはホストから読み取り専用で借りていました。2026-11-21には、PowerShell 7 のない新しいサンドボックスで Python 3.13 と Git を公式のインストーラーから入れ、`tools\setup.cmd`とランチャーの起動前の確認が、日本語を含むcheckoutのパスでも通りました。トンネルは起動していません。限定的な試行で、実用・本番の受入ではありません。AIにPCを操作させるソフトです。承認窓の内容を読んでから押してください。コマンドの意味を判断できる方だけ使ってください。
 
 合成テストだけで確認したもの：`allowed-roots.txt`（UTF-8、BOMの有無どちらも）の日本語・アクセント付きの名前、ファイル読み取りツール、ローカルのGit履歴、doctorの診断。
@@ -287,11 +294,12 @@ Brokerのパイプが用意できるまで待ってからトンネルを起動�
 
 セッションを 1 回承認すると、ChatGPT が自分の Hyper-V VM の画面を見て操作し、専用の 2 フォルダを通してファイルをやり取りできます。VM の画面やファイルは ChatGPT に届くことがあります。ネットから切り離した専用の VM に、サンプルだけを入れて使ってください。[VM 操作の手順](docs/vm-control.ja.md)
 
-## v0.7.0 の変更
+## v0.7.1 の変更
 
-任意で Hyper-V VM の画面操作とファイル転送を使える開発者プレビューです。通常の同梱ランチャーは 49 ツール、有効な VM 設定があり編集・作成 pilot がオンの場合は VM 用ランチャーで 58 ツールが登録されます。
+Python 版の最後のリリースです。動作は変わりません。ツール数も v0.7.0 と同じです。
 
-- Host と Muse ブリッジは、見つからない許可フォルダを警告付きでスキップします。セットアップの確認と Config Builder でも不足を報告します。
+- サーバーが ChatGPT に伝える版の表記を、v0.6 から v0.7 に直しました。
+- 文書の修正：この README の版の表記と、導入手順の v0.4.0・v0.5.0 からの更新手順。
 
 これまでの変更は [CHANGELOG.ja.md](CHANGELOG.ja.md) を見てください。
 
@@ -310,7 +318,7 @@ Brokerのパイプが用意できるまで待ってからトンネルを起動�
 
 **無料ですか？** はい。AGPL v3.0 です。任意の有料ガイドもあります。
 
-**本番で使えますか？** 使えません。v0.6 は開発者向けプレビューで、`remote_ready=false` を返します。
+**本番で使えますか？** 使えません。v0.7 は開発者向けプレビューで、`remote_ready=false` を返します。
 
 **Muse は PC を操作できますか？** 読み取り専用のブリッジでは操作できません。コマンドは断ります。
 
