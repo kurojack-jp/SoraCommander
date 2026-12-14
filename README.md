@@ -2,7 +2,7 @@
 
 **[日本語はこちら](#日本語)**
 
-> **v0.7.1 is the final release of this Python edition.** Development has ended, and a successor written in Rust is in progress. v0.7.1 changes no behavior; it only fixes version labels and documentation. No further updates are planned.
+> **v0.7.1 is the final release of this Python edition.** Development has ended. The successor, rewritten in Rust, is published at [kurojack-jp/SoraCommander-Rust](https://github.com/kurojack-jp/SoraCommander-Rust); use it for new setups. v0.7.1 changes no behavior; it only fixes version labels and documentation. No further updates are planned.
 
 **An open-source MCP server for Windows that lets ChatGPT read files and run approved commands on your PC, from an ordinary chat.** Reads inside folders you allow need no approval. Commands that are not plainly safe, and file edits, run only after you click **Approve** in a window on your PC.
 
@@ -189,7 +189,7 @@ Sora Commander is an independent project. It is not made, endorsed or supported 
 
 ## 日本語
 
-> **v0.7.1 は、この Python 版の最後のリリースです。** 開発はここで終了し、後継の Rust 版を開発中です。v0.7.1 は動作を変えず、版の表記と文書を直しただけです。今後の更新の予定はありません。
+> **v0.7.1 は、この Python 版の最後のリリースです。** 開発はここで終了しました。後継の Rust 版は [kurojack-jp/SoraCommander-Rust](https://github.com/kurojack-jp/SoraCommander-Rust) で公開しています。新しく使うときはそちらを使ってください。v0.7.1 は動作を変えず、版の表記と文書を直しただけです。今後の更新の予定はありません。
 
 > **まず ChatGPT のプランを確認**
 >
